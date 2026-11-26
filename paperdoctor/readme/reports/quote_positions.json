@@ -1,0 +1,2552 @@
+[
+  {
+    "id": "claim-1",
+    "quote": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          83.0,
+          530.9,
+          128.0
+        ],
+        "term": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+        "candidate": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          96.6,
+          310.5,
+          129.2
+        ],
+        "term": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+        "candidate": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-2",
+    "quote": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          172.3,
+          502.7,
+          204.9
+        ],
+        "term": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+        "candidate": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 6",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-3",
+    "quote": "with 31 binary columns for the presence of each sign type",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          173.5,
+          408.7,
+          206.1
+        ],
+        "term": "with 31 binary columns for the presence of each sign type",
+        "candidate": "with 31 binary columns for the presence of each sign type",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-4",
+    "quote": "Germany (n = 264) and France (n = 148) provide most records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          412.9,
+          187.0,
+          529.7,
+          204.9
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          199.4,
+          270.2,
+          232.0
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-5",
+    "quote": "I restricted the analysis to these two countries and removed duplicate records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          285.4,
+          199.4,
+          530.9,
+          219.6
+        ],
+        "term": "I restricted the analysis to these two countries and removed duplicate records",
+        "candidate": "I restricted the analysis to these two countries and removed duplicate records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          200.6,
+          269.0,
+          233.2
+        ],
+        "term": "I restricted the analysis to these two countries and removed duplicate records",
+        "candidate": "I restricted the analysis to these two countries and removed duplicate records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-6",
+    "quote": "I calculated the proportion of objects carrying each sign type in each country and counted the objects from each site",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          212.9,
+          530.9,
+          245.5
+        ],
+        "term": "I calculated the proportion of objects carrying each sign type in each country and counted the objects from each site",
+        "candidate": "I calculated the proportion of objects carrying each sign type in each country a",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          214.1,
+          313.9,
+          246.7
+        ],
+        "term": "I calculated the proportion of objects carrying each sign type in each country and counted the objects from each site",
+        "candidate": "I calculated the proportion of objects carrying each sign type in each country a",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-7",
+    "quote": "The analysed sample contains 108 objects (46 German, 62 French)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          80.7,
+          619.6,
+          409.7,
+          652.2
+        ],
+        "term": "The analysed sample contains 108 objects (46 German, 62 French)",
+        "candidate": "The analysed sample contains 108 objects (46 German, 62 French)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-8",
+    "quote": "The most frequent sign type is notch in Germany and notch in France",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          413.1,
+          619.6,
+          530.9,
+          639.9
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          633.2,
+          302.8,
+          653.4
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-9",
+    "quote": "The German objects come from 9 sites and the French objects from 21",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          305.8,
+          620.8,
+          490.5,
+          653.4
+        ],
+        "term": "The German objects come from 9 sites and the French objects from 21",
+        "candidate": "The German objects come from",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-10",
+    "quote": "Figure 1 shows how the common sign types are spread across these sites",
+    "status": "info",
+    "matches": [
+      {
+        "page": 3,
+        "bbox": [
+          82.3,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 3,
+        "bbox": [
+          71.6,
+          69.5,
+          299.3,
+          102.1
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-11",
+    "quote": "Number of objects at each site carrying each of the ten most common sign types",
+    "status": "info",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          127.6,
+          652.8,
+          530.0,
+          685.4
+        ],
+        "term": "Number of objects at each site carrying each of the ten most common sign types",
+        "candidate": "Number of objects at each site carrying each of the ten most common sign types",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-12",
+    "quote": "Sites are ordered by their total number of analysed objects; sites with none of these sign types are not shown",
+    "status": "info",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          127.6,
+          654.0,
+          528.8,
+          698.9
+        ],
+        "term": "Sites are ordered by their total number of analysed objects; sites with none of these sign types are not shown",
+        "candidate": "Sites are ordered by their total number of analysed objects; sites with none of",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-13",
+    "quote": "These patterns should be read cautiously",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          80.7,
+          95.6,
+          277.6,
+          115.9
+        ],
+        "term": "These patterns should be read cautiously",
+        "candidate": "These patterns should be read cautiously",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-14",
+    "quote": "Vogelherd alone supplies 30% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          279.6,
+          95.6,
+          529.5,
+          115.9
+        ],
+        "term": "Vogelherd alone supplies 30% of the German objects",
+        "candidate": "Vogelherd alone supplies 30% of the German objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-15",
+    "quote": "Castanet supplies 13% of the French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          101.1,
+          109.2,
+          296.1,
+          129.4
+        ],
+        "term": "Castanet supplies 13% of the French ones",
+        "candidate": "Castanet supplies 13% of the French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-16",
+    "quote": "a national difference may reflect the excavation and preservation history of a few sites",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          309.6,
+          109.2,
+          530.9,
+          129.4
+        ],
+        "term": "a national difference may reflect the excavation and preservation history of a few sites",
+        "candidate": "a national difference may reflect the excavation and preservation history of a f",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          122.7,
+          268.3,
+          155.3
+        ],
+        "term": "a national difference may reflect the excavation and preservation history of a few sites",
+        "candidate": "a national difference may reflect the excavation and preservation history of a f",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-17",
+    "quote": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          272.6,
+          122.7,
+          530.9,
+          155.3
+        ],
+        "term": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+        "candidate": "Objects from the same layer are not independent, so sites rather than objects ar",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          123.9,
+          313.1,
+          156.5
+        ],
+        "term": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+        "candidate": "Objects from the same layer are not independent, so sites rather than objects ar",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-18",
+    "quote": "In this sample, Germany and France share their common sign types and differ only in rare ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          199.7,
+          529.7,
+          232.3
+        ],
+        "term": "In this sample, Germany and France share their common sign types and differ only in rare ones",
+        "candidate": "In this sample, Germany and France share their common sign types and differ only",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-19",
+    "quote": "Notches and lines are the two most frequent signs in both countries",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          109.4,
+          213.2,
+          478.8,
+          245.8
+        ],
+        "term": "Notches and lines are the two most frequent signs in both countries",
+        "candidate": "Notches and lines are the two most frequent signs in both countries",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-20",
+    "quote": "Notches appear on 57% of German objects and 45% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          213.2,
+          530.9,
+          245.8
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          214.4,
+          325.9,
+          259.4
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-21",
+    "quote": "lines on 35% and 35%",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          350.1,
+          228.0,
+          456.9,
+          245.8
+        ],
+        "term": "lines on 35% and 35%",
+        "candidate": "lines on 35% and 35%",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-22",
+    "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          228.0,
+          531.2,
+          272.9
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          80.8,
+          241.5,
+          289.2,
+          274.1
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-23",
+    "quote": "vulva signs appear only in France, on 8% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          112.3,
+          241.5,
+          510.5,
+          286.5
+        ],
+        "term": "vulva signs appear only in France, on 8% of French objects",
+        "candidate": "vulva signs appear only in France, on 8% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-24",
+    "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          321.5,
+          241.5,
+          536.5,
+          286.5
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          255.1,
+          529.7,
+          287.7
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-25",
+    "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          495.6,
+          268.6,
+          537.6,
+          286.5
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          281.0,
+          407.3,
+          301.2
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-26",
+    "quote": "removed duplicate records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          214.1,
+          211.6,
+          232.0
+        ],
+        "term": "removed duplicate records",
+        "candidate": "removed duplicate records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-27",
+    "quote": "calculated the proportion of objects carrying each sign type in each country",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          212.9,
+          530.9,
+          245.5
+        ],
+        "term": "calculated the proportion of objects carrying each sign type in each country",
+        "candidate": "calculated the proportion of objects carrying each sign type in each country",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          214.1,
+          313.9,
+          246.7
+        ],
+        "term": "calculated the proportion of objects carrying each sign type in each country",
+        "candidate": "calculated the proportion of objects carrying each sign type in each country",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-28",
+    "quote": "counted the objects from each site",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          226.5,
+          335.1,
+          246.7
+        ],
+        "term": "counted the objects from each site",
+        "candidate": "counted the objects from each site",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-29",
+    "quote": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FALSE) |> pull(sign)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          92.5,
+          390.6,
+          349.3,
+          434.6
+        ],
+        "term": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FALSE) |> pull(sign)",
+        "candidate": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FA",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          92.5,
+          404.1,
+          313.7,
+          448.2
+        ],
+        "term": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FALSE) |> pull(sign)",
+        "candidate": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FA",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-30",
+    "quote": "Figure 1 shows how the common sign types are spread across these sites",
+    "status": "info",
+    "matches": [
+      {
+        "page": 3,
+        "bbox": [
+          82.3,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 3,
+        "bbox": [
+          71.6,
+          69.5,
+          299.3,
+          102.1
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-31",
+    "quote": "Sites are ordered by their total number of analysed objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          127.6,
+          654.0,
+          438.8,
+          686.6
+        ],
+        "term": "Sites are ordered by their total number of analysed objects",
+        "candidate": "Sites are ordered by their total number of analysed objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-32",
+    "quote": "Vogelherd alone supplies 30% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          279.6,
+          95.6,
+          529.5,
+          115.9
+        ],
+        "term": "Vogelherd alone supplies 30% of the German objects",
+        "candidate": "Vogelherd alone supplies 30% of the German objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-33",
+    "quote": "Castanet supplies 13% of the French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          101.1,
+          109.2,
+          296.1,
+          129.4
+        ],
+        "term": "Castanet supplies 13% of the French ones",
+        "candidate": "Castanet supplies 13% of the French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-34",
+    "quote": "Objects from the same layer are not independent",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          272.6,
+          122.7,
+          514.4,
+          143.0
+        ],
+        "term": "Objects from the same layer are not independent",
+        "candidate": "Objects from the same layer are not independent",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-35",
+    "quote": "sites rather than objects are the better unit of comparison",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          123.9,
+          364.4,
+          156.5
+        ],
+        "term": "sites rather than objects are the better unit of comparison",
+        "candidate": "sites rather than objects are the better unit of comparison",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-36",
+    "quote": "In this sample, Germany and France share their common sign types",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          199.7,
+          419.0,
+          232.3
+        ],
+        "term": "In this sample, Germany and France share their common sign types",
+        "candidate": "In this sample, Germany and France share their common sign types",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-37",
+    "quote": "differ only in rare ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          440.0,
+          199.7,
+          530.9,
+          219.9
+        ],
+        "term": "differ only in rare ones",
+        "candidate": "differ only in rare ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          72.7,
+          214.4,
+          114.7,
+          232.3
+        ],
+        "term": "differ only in rare ones",
+        "candidate": "differ only in rare ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-38",
+    "quote": "Notches appear on 57% of German objects and 45% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          213.2,
+          530.9,
+          245.8
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          214.4,
+          325.9,
+          259.4
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-39",
+    "quote": "lines on 35% and 35%",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          350.1,
+          228.0,
+          456.9,
+          245.8
+        ],
+        "term": "lines on 35% and 35%",
+        "candidate": "lines on 35% and 35%",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-40",
+    "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          228.0,
+          531.2,
+          272.9
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          80.8,
+          241.5,
+          289.2,
+          274.1
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-41",
+    "quote": "vulva signs appear only in France, on 8% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          112.3,
+          241.5,
+          510.5,
+          286.5
+        ],
+        "term": "vulva signs appear only in France, on 8% of French objects",
+        "candidate": "vulva signs appear only in France, on 8% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-42",
+    "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          321.5,
+          241.5,
+          536.5,
+          286.5
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          255.1,
+          529.7,
+          287.7
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-43",
+    "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          495.6,
+          268.6,
+          537.6,
+          286.5
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          281.0,
+          407.3,
+          301.2
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-44",
+    "quote": "I ask whether sign repertoires differ between Germany and France",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          292.9,
+          83.0,
+          530.9,
+          115.6
+        ],
+        "term": "I ask whether sign repertoires differ between Germany and France",
+        "candidate": "I ask whether sign repertoires differ between Germany and France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          96.6,
+          310.9,
+          129.2
+        ],
+        "term": "I ask whether sign repertoires differ between Germany and France",
+        "candidate": "I ask whether sign repertoires differ between Germany and France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-45",
+    "quote": "removed duplicate records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          214.1,
+          211.6,
+          232.0
+        ],
+        "term": "removed duplicate records",
+        "candidate": "removed duplicate records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-46",
+    "quote": "calculated the proportion of objects carrying each sign type in each country",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          212.9,
+          530.9,
+          245.5
+        ],
+        "term": "calculated the proportion of objects carrying each sign type in each country",
+        "candidate": "calculated the proportion of objects carrying each sign type in each country",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          214.1,
+          313.9,
+          246.7
+        ],
+        "term": "calculated the proportion of objects carrying each sign type in each country",
+        "candidate": "calculated the proportion of objects carrying each sign type in each country",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-47",
+    "quote": "counted the objects from each site",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          226.5,
+          335.1,
+          246.7
+        ],
+        "term": "counted the objects from each site",
+        "candidate": "counted the objects from each site",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-48",
+    "quote": "Figure 1 shows how the common sign types are spread across these sites",
+    "status": "info",
+    "matches": [
+      {
+        "page": 3,
+        "bbox": [
+          82.3,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 3,
+        "bbox": [
+          71.6,
+          69.5,
+          299.3,
+          102.1
+        ],
+        "term": "Figure 1 shows how the common sign types are spread across these sites",
+        "candidate": "Figure 1 shows how the common sign types are spread across these sites",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-49",
+    "quote": "Sites are ordered by their total number of analysed objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          127.6,
+          654.0,
+          438.8,
+          686.6
+        ],
+        "term": "Sites are ordered by their total number of analysed objects",
+        "candidate": "Sites are ordered by their total number of analysed objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-50",
+    "quote": "Notches appear on 57% of German objects and 45% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          213.2,
+          530.9,
+          245.8
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          214.4,
+          325.9,
+          259.4
+        ],
+        "term": "Notches appear on 57% of German objects and 45% of French objects",
+        "candidate": "Notches appear on 57% of German objects and 45% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-51",
+    "quote": "lines on 35% and 35%",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          350.1,
+          228.0,
+          456.9,
+          245.8
+        ],
+        "term": "lines on 35% and 35%",
+        "candidate": "lines on 35% and 35%",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-52",
+    "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          289.1,
+          228.0,
+          531.2,
+          272.9
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          80.8,
+          241.5,
+          289.2,
+          274.1
+        ],
+        "term": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "candidate": "oblique lines occur on 15% of German objects but 2% of French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-53",
+    "quote": "vulva signs appear only in France, on 8% of French objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          112.3,
+          241.5,
+          510.5,
+          286.5
+        ],
+        "term": "vulva signs appear only in France, on 8% of French objects",
+        "candidate": "vulva signs appear only in France, on 8% of French objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-54",
+    "quote": "Vogelherd alone supplies 30% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          279.6,
+          95.6,
+          529.5,
+          115.9
+        ],
+        "term": "Vogelherd alone supplies 30% of the German objects",
+        "candidate": "Vogelherd alone supplies 30% of the German objects",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-55",
+    "quote": "Castanet supplies 13% of the French ones",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          101.1,
+          109.2,
+          296.1,
+          129.4
+        ],
+        "term": "Castanet supplies 13% of the French ones",
+        "candidate": "Castanet supplies 13% of the French ones",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-56",
+    "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          321.5,
+          241.5,
+          536.5,
+          286.5
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          255.1,
+          529.7,
+          287.7
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-57",
+    "quote": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+    "status": "info",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          80.7,
+          540.7,
+          517.8,
+          573.3
+        ],
+        "term": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+        "candidate": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-58",
+    "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+    "status": "info",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          82.3,
+          554.2,
+          532.5,
+          586.8
+        ],
+        "term": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+        "candidate": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in t",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          81.1,
+          555.4,
+          312.5,
+          588.0
+        ],
+        "term": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+        "candidate": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in t",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-59",
+    "quote": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          315.1,
+          567.8,
+          530.9,
+          588.0
+        ],
+        "term": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+        "candidate": "where ivory figurines and flutes were found in well-dated layers (Higham et al",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          80.7,
+          581.3,
+          261.7,
+          613.9
+        ],
+        "term": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+        "candidate": "where ivory figurines and flutes were found in well-dated layers (Higham et al",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-60",
+    "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          270.1,
+          569.0,
+          530.9,
+          601.6
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          81.1,
+          594.9,
+          312.2,
+          615.1
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-61",
+    "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          276.6,
+          628.8,
+          529.7,
+          649.0
+        ],
+        "term": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+        "candidate": "Repeated sequences of such marks",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-62",
+    "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          292.9,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          69.5,
+          529.7,
+          114.4
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-63",
+    "quote": "SignBase v1.0 (Bentz et al., 2020)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          172.3,
+          248.1,
+          192.5
+        ],
+        "term": "SignBase v1.0 (Bentz et al., 2020)",
+        "candidate": "SignBase v1.0 (Bentz et al., 2020)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-64",
+    "quote": "SignBase (Dutkiewicz et al., 2020)",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          264.3,
+          96.6,
+          434.0,
+          114.4
+        ],
+        "term": "SignBase (Dutkiewicz et al., 2020)",
+        "candidate": "SignBase (Dutkiewicz et al., 2020)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-65",
+    "quote": "Germany (n = 264) and France (n = 148) provide most records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          412.9,
+          187.0,
+          529.7,
+          204.9
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          199.4,
+          270.2,
+          232.0
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-66",
+    "quote": "removed duplicate records",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          214.1,
+          211.6,
+          232.0
+        ],
+        "term": "removed duplicate records",
+        "candidate": "removed duplicate records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-67",
+    "quote": "The German objects come from 9 sites and the French objects from 21",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          305.8,
+          620.8,
+          490.5,
+          653.4
+        ],
+        "term": "The German objects come from 9 sites and the French objects from 21",
+        "candidate": "The German objects come from",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-68",
+    "quote": "The most frequent sign type is notch in Germany and notch in France",
+    "status": "info",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          413.1,
+          619.6,
+          530.9,
+          639.9
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          633.2,
+          302.8,
+          653.4
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-69",
+    "quote": "sites with none of these sign types are not shown",
+    "status": "info",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          414.5,
+          654.0,
+          530.9,
+          686.6
+        ],
+        "term": "sites with none of these sign types are not shown",
+        "candidate": "sites with none of these sign types are not shown",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 4,
+        "bbox": [
+          127.6,
+          667.5,
+          250.8,
+          700.1
+        ],
+        "term": "sites with none of these sign types are not shown",
+        "candidate": "sites with none of these sign types are not shown",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "claim-70",
+    "quote": "so a national difference may reflect the excavation and preservation history of a few sites",
+    "status": "info",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          297.2,
+          109.2,
+          530.9,
+          129.4
+        ],
+        "term": "so a national difference may reflect the excavation and preservation history of a few sites",
+        "candidate": "so a national difference may reflect the excavation and preservation history of",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          122.7,
+          268.3,
+          155.3
+        ],
+        "term": "so a national difference may reflect the excavation and preservation history of a few sites",
+        "candidate": "so a national difference may reflect the excavation and preservation history of",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-0",
+    "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          222.9,
+          554.2,
+          529.5,
+          574.5
+        ],
+        "term": "Its best-known objects come from Hohle Fels and Geissenklösterle",
+        "candidate": "Its best-known objects come from Hohle Fels and Geissenklösterle",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-1",
+    "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          276.6,
+          628.8,
+          529.7,
+          649.0
+        ],
+        "term": "Repeated sequences of such marks have been read as possible notational or information-storage devices",
+        "candidate": "Repeated sequences of such marks",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-2",
+    "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          292.9,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          69.5,
+          529.7,
+          102.1
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-3",
+    "quote": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          83.0,
+          530.9,
+          128.0
+        ],
+        "term": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+        "candidate": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          96.6,
+          310.5,
+          129.2
+        ],
+        "term": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+        "candidate": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-4",
+    "quote": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the analysis to these two countries and removed duplicate records",
+    "status": "error",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          294.1,
+          185.8,
+          530.9,
+          218.4
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the analysis to these two countries and removed duplicate records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          187.0,
+          508.6,
+          232.0
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the analysis to these two countries and removed duplicate records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-5",
+    "quote": "The analysed sample contains 108 objects (46 German, 62 French)",
+    "status": "error",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          80.7,
+          619.6,
+          409.7,
+          652.2
+        ],
+        "term": "The analysed sample contains 108 objects (46 German, 62 French)",
+        "candidate": "The analysed sample contains 108 objects (46 German, 62 French)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-6",
+    "quote": "The most frequent sign type is notch in Germany and notch in France",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          413.1,
+          619.6,
+          530.9,
+          639.9
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          633.2,
+          302.8,
+          653.4
+        ],
+        "term": "The most frequent sign type is notch in Germany and notch in France",
+        "candidate": "The most frequent sign type is notch in Germany and notch in France",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-7",
+    "quote": "Bockstein−Törle",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          165.3,
+          512.0,
+          238.6,
+          528.1
+        ],
+        "term": "Bockstein−Törle",
+        "candidate": "Bockstein−Törle",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-8",
+    "quote": "Hohlenstein−Stadel",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 4,
+        "bbox": [
+          149.3,
+          527.3,
+          238.6,
+          543.5
+        ],
+        "term": "Hohlenstein−Stadel",
+        "candidate": "Hohlenstein−Stadel",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-9",
+    "quote": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of the French ones",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          279.6,
+          95.6,
+          532.5,
+          115.9
+        ],
+        "term": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of the French ones",
+        "candidate": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          96.8,
+          329.6,
+          141.8
+        ],
+        "term": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of the French ones",
+        "candidate": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-10",
+    "quote": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          272.6,
+          122.7,
+          530.9,
+          155.3
+        ],
+        "term": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+        "candidate": "Objects from the same layer are not independent, so sites rather than objects ar",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          123.9,
+          313.1,
+          156.5
+        ],
+        "term": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+        "candidate": "Objects from the same layer are not independent, so sites rather than objects ar",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-11",
+    "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          321.5,
+          241.5,
+          536.5,
+          286.5
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          255.1,
+          529.7,
+          287.7
+        ],
+        "term": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+        "candidate": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the Germ",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-12",
+    "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 5,
+        "bbox": [
+          495.6,
+          268.6,
+          537.6,
+          286.5
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 5,
+        "bbox": [
+          81.1,
+          281.0,
+          407.3,
+          301.2
+        ],
+        "term": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "candidate": "these few rare-sign contrasts do not yet show separate regional traditions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-13",
+    "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          270.1,
+          569.0,
+          530.9,
+          601.6
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          81.1,
+          594.9,
+          312.2,
+          615.1
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "txt-14",
+    "quote": "signbase <- read_csv(\"https://ndownloader.figshare.com/files/24118688\", show_col_types = FALS",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          75.8,
+          445.9,
+          612.0,
+          465.3
+        ],
+        "term": "signbase <- read_csv(\"https://ndownloader.figshare.com/files/24118688\", show_col_types = FALS",
+        "candidate": "signbase <- read_csv(\"https://ndownloader.figshare.com/files/24118688\", show_col",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "ref-002",
+    "quote": "",
+    "status": "error",
+    "matches": []
+  },
+  {
+    "id": "prior-2",
+    "quote": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          172.3,
+          502.7,
+          204.9
+        ],
+        "term": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+        "candidate": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 6",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-3",
+    "quote": "with 31 binary columns for the presence of each sign type",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          82.3,
+          173.5,
+          408.7,
+          206.1
+        ],
+        "term": "with 31 binary columns for the presence of each sign type",
+        "candidate": "with 31 binary columns for the presence of each sign type",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-4",
+    "quote": "Germany (n = 264) and France (n = 148) provide most records",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          412.9,
+          187.0,
+          529.7,
+          204.9
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          199.4,
+          270.2,
+          232.0
+        ],
+        "term": "Germany (n = 264) and France (n = 148) provide most records",
+        "candidate": "Germany (n = 264) and France (n = 148) provide most records",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-57",
+    "quote": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          80.7,
+          540.7,
+          517.8,
+          573.3
+        ],
+        "term": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+        "candidate": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-58",
+    "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          82.3,
+          554.2,
+          532.5,
+          586.8
+        ],
+        "term": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+        "candidate": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in t",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          81.1,
+          555.4,
+          312.5,
+          588.0
+        ],
+        "term": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+        "candidate": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in t",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-59",
+    "quote": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          315.1,
+          567.8,
+          530.9,
+          588.0
+        ],
+        "term": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+        "candidate": "where ivory figurines and flutes were found in well-dated layers (Higham et al",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          80.7,
+          581.3,
+          261.7,
+          613.9
+        ],
+        "term": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+        "candidate": "where ivory figurines and flutes were found in well-dated layers (Higham et al",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-60",
+    "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          270.1,
+          569.0,
+          530.9,
+          601.6
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 1,
+        "bbox": [
+          81.1,
+          594.9,
+          312.2,
+          615.1
+        ],
+        "term": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+        "candidate": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 ye",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-61",
+    "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+    "status": "error",
+    "matches": [
+      {
+        "page": 1,
+        "bbox": [
+          276.6,
+          628.8,
+          529.7,
+          649.0
+        ],
+        "term": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+        "candidate": "Repeated sequences of such marks",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-62",
+    "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          292.9,
+          68.3,
+          530.9,
+          100.9
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      },
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          69.5,
+          529.7,
+          114.4
+        ],
+        "term": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+        "candidate": "If they were shared conventions, their repertoires might differ between regions",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-63",
+    "quote": "SignBase v1.0 (Bentz et al., 2020)",
+    "status": "warning",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          81.1,
+          172.3,
+          248.1,
+          192.5
+        ],
+        "term": "SignBase v1.0 (Bentz et al., 2020)",
+        "candidate": "SignBase v1.0 (Bentz et al., 2020)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  },
+  {
+    "id": "prior-64",
+    "quote": "SignBase (Dutkiewicz et al., 2020)",
+    "status": "pass",
+    "matches": [
+      {
+        "page": 2,
+        "bbox": [
+          264.3,
+          96.6,
+          434.0,
+          114.4
+        ],
+        "term": "SignBase (Dutkiewicz et al., 2020)",
+        "candidate": "SignBase (Dutkiewicz et al., 2020)",
+        "page_width": 612.0,
+        "page_height": 792.0
+      }
+    ]
+  }
+]

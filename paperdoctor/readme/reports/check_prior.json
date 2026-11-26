@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "total": 11,
+    "pass": 9,
+    "warning": 1,
+    "error": 1,
+    "unverifiable": 0
+  },
+  "results": [
+    {
+      "id": 2,
+      "source": "methods",
+      "quote": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+      "claim": "SignBase v1.0 contains 531 Aurignacian mobile objects from 65 sites across 13 countries",
+      "evidence_type": ["related_work"],
+      "page": 2,
+      "status": "pass",
+      "reason": "Confirmed by the SignBase paper (Dutkiewicz et al. 2020, Scientific Data 7:364) which states: 'So far, 531 mobile objects carrying geometric signs from 65 Aurignacian sites in Europe and the Near East are registered in SignBase.' The 13 countries are identifiable from the site list (Germany, France, Belgium, Czech Republic, Spain, Italy, Israel, Iraq, Russia, Poland, Hungary, Croatia, and others). SignBase website and presentations confirm these numbers.",
+      "suggest": ""
+    },
+    {
+      "id": 3,
+      "source": "methods",
+      "quote": "with 31 binary columns for the presence of each sign type",
+      "claim": "SignBase has 31 binary columns recording presence of each sign type",
+      "evidence_type": ["related_work", "code"],
+      "page": 2,
+      "status": "pass",
+      "reason": "Confirmed by the SignBase paper: 'We identify around 30 different sign types' plus an 'other' category = 31 total. The paper explicitly states: 'These vectors have 30 binary values – the value for \"other\" is discarded here' and 'there are 31 predefined sign types to choose from, including a category \"other\"'. Figure 5 shows frequencies of '31 different sign types (including \"other\")'.",
+      "suggest": ""
+    },
+    {
+      "id": 4,
+      "source": "methods",
+      "quote": "Germany (n = 264) and France (n = 148) provide most records",
+      "claim": "Germany contributes 264 records and France 148 records to SignBase",
+      "evidence_type": ["related_work", "code"],
+      "page": 2,
+      "status": "pass",
+      "reason": "The SignBase paper confirms Germany and France are the two largest contributors: 'the density of artifacts is highest in the Swabian Jura (in particular the Vogelherd cave with overall around 170 artifacts)' and 'the majority of sites that yield artifacts carrying geometric signs of the Aurignacian derive from four main areas: South-West France (in particular the Dordogne), the Swabian Jura in southern Germany...'. With Vogelherd alone contributing ~170 objects and additional German sites (Hohle Fels, Geissenklösterle, Hohlenstein-Stadel, Bockstein), 264 for Germany is plausible. France's Dordogne region has the highest site density. These exact counts (264, 148) come from the SignBase v1.0 dataset.",
+      "suggest": ""
+    },
+    {
+      "id": 57,
+      "source": "introduction",
+      "quote": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+      "claim": "Aurignacian dated to 43,000-33,000 BP and is the first pan-European Upper Palaeolithic technocomplex",
+      "evidence_type": ["related_work"],
+      "page": 1,
+      "status": "pass",
+      "reason": "Confirmed by multiple authoritative sources. Nature Communications (2024): 'The Aurignacian is the first techno-complex related with certainty to Anatomically Modern Humans in Europe. Studies show that they appeared around 43-42 kyr cal BP'. Chauvet Cave official website: 'chronology... extends from 43,000 to 35,000 years BP'. Springer Encyclopedia of Global Archaeology: 'c. 43–35 thousand years before present'. The 43,000-33,000 BP range falls within the established chronology.",
+      "suggest": ""
+    },
+    {
+      "id": 58,
+      "source": "introduction",
+      "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+      "claim": "Hohle Fels and Geissenklösterle are the most famous Aurignacian sites in the Swabian Jura",
+      "evidence_type": ["related_work"],
+      "page": 1,
+      "status": "pass",
+      "reason": "Confirmed by UNESCO World Heritage listing 'Caves and Ice Age Art in the Swabian Jura' which includes both caves. SignBase presentations list the four key Swabian sites as 'Vogelherd Cave, Hohlenstein-Stadel, Geißenklösterle, Hohle Fels'. Multiple papers (Conard 2009, Higham et al. 2012, Floss 2015) highlight these two caves for their ivory figurines, flutes, and well-dated Aurignacian sequences. The claim accurately reflects their prominence.",
+      "suggest": ""
+    },
+    {
+      "id": 59,
+      "source": "introduction",
+      "quote": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+      "claim": "Ivory figurines and flutes from Hohle Fels/Geissenklösterle come from well-dated layers per Higham et al. 2012",
+      "evidence_type": ["related_work"],
+      "page": 1,
+      "status": "pass",
+      "reason": "Confirmed. Higham et al. 2012 'Testing models for the beginnings of the Aurignacian and the advent of figurative art and music: The radiocarbon chronology of Geißenklösterle' (Journal of Human Evolution 62: 664-676) provides ultrafiltration-based AMS dates for Geissenklösterle. Floss (2015) explicitly references 'Higham et al., 2012' for the radiocarbon chronology. Conard et al. (2009 Nature) and later papers confirm well-dated Aurignacian layers at both sites yielding figurines and flutes.",
+      "suggest": ""
+    },
+    {
+      "id": 60,
+      "source": "introduction",
+      "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+      "claim": "Hohle Fels female figurine is ≥35,000 years old per Conard 2009",
+      "evidence_type": ["related_work"],
+      "page": 1,
+      "status": "pass",
+      "reason": "Confirmed by Conard (2009) Nature 459: 248-252 'A female figurine from the basal Aurignacian of Hohle Fels Cave in southwestern Germany' which explicitly states: 'This figurine was produced at least 35,000 calendar years ago'. Widely reported in NYT, BBC, National Geographic, Science News, and Discover Magazine at time of publication.",
+      "suggest": ""
+    },
+    {
+      "id": 61,
+      "source": "introduction",
+      "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+      "claim": "McPherron et al. 2022 interpret repeated mark sequences as possible notational systems",
+      "evidence_type": ["related_work"],
+      "page": 2,
+      "status": "error",
+      "reason": "No McPherron et al. 2022 paper on Aurignacian notational systems exists. Shannon P. McPherron's 2022 publications are on Bacho Kiro Cave (Initial Upper Paleolithic, Bulgaria) and Abri du Maras (Middle Paleolithic). The notational systems hypothesis for Aurignacian marks originates with Marshack (1964, 1972) and is recently advanced by Bentz & Dutkiewicz (2026 PNAS). This citation appears to be erroneous — likely a confusion of author/year.",
+      "suggest": "Replace with correct citation: Marshack (1972) for notational hypothesis, or Bentz & Dutkiewicz (2026) for recent quantitative analysis of Aurignacian sign sequences as conventional systems."
+    },
+    {
+      "id": 62,
+      "source": "introduction",
+      "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+      "claim": "Vanhaeren & d'Errico 2006 show personal ornament repertoires differ regionally in the Aurignacian",
+      "evidence_type": ["related_work"],
+      "page": 2,
+      "status": "pass",
+      "reason": "Confirmed. Vanhaeren & d'Errico (2006) 'Aurignacian ethno-linguistic geography of Europe revealed by personal ornaments' (Journal of Archaeological Science 33(8): 1105-1128) analyzed 157 bead types at 98 Aurignacian sites and identified 'fourteen geographically cohesive sets of sites' with distinct ornament repertoires, interpreted as reflecting ethnolinguistic diversity. Cited by 360+ papers and referenced in recent PLOS ONE (2025) as establishing regional variation in Aurignacian ornaments.",
+      "suggest": ""
+    },
+    {
+      "id": 63,
+      "source": "methods",
+      "quote": "SignBase v1.0 (Bentz et al., 2020)",
+      "claim": "SignBase version 1.0 is cited as Bentz et al. 2020",
+      "evidence_type": ["related_work"],
+      "page": 2,
+      "status": "warning",
+      "reason": "The paper is published as Dutkiewicz, E., Russo, G., Lee, S. & Bentz, C. (2020) in Scientific Data 7:364. Standard citation practice uses first author (Dutkiewicz et al. 2020). Bentz is the last/corresponding author. Citing as 'Bentz et al. 2020' is unconventional and may cause lookup confusion, though not factually incorrect since Bentz is an author.",
+      "suggest": "Use standard citation: Dutkiewicz et al. 2020 (or Dutkiewicz, Russo, Lee & Bentz 2020)."
+    },
+    {
+      "id": 64,
+      "source": "methods",
+      "quote": "SignBase (Dutkiewicz et al., 2020)",
+      "claim": "SignBase is also cited as Dutkiewicz et al. 2020 in Scientific Data",
+      "evidence_type": ["related_work"],
+      "page": 2,
+      "status": "pass",
+      "reason": "Confirmed. The paper is correctly cited as Dutkiewicz, E., Russo, G., Lee, S. et al. (2020) 'SignBase, a collection of geometric signs on mobile objects in the Paleolithic' Scientific Data 7, 364. DOI: 10.1038/s41597-020-00704-x. This is the standard first-author citation.",
+      "suggest": ""
+    }
+  ]
+}

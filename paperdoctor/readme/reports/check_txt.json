@@ -1,0 +1,114 @@
+{
+  "summary": {
+    "total_issues": 12,
+    "warning_issues": 10,
+    "error_issues": 2
+  },
+  "results": [
+    {
+      "page": 1,
+      "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle",
+      "status": "warning",
+      "reason": "Inconsistent spelling of 'Geissenklösterle' vs 'Geißenklösterle' used in reference (Higham et al., 2012). The reference uses 'Geißenklösterle' with ß, while the text uses 'Geissenklösterle' with ss.",
+      "suggest": "Standardize spelling to match the reference: 'Geißenklösterle' or consistently use 'Geissenklösterle' throughout."
+    },
+    {
+      "page": 1,
+      "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices",
+      "status": "warning",
+      "reason": "Passive voice 'have been read as' obscures agency. Who read them this way? The citation (McPherron et al., 2022) appears to be about crocodile bone modifications, not Aurignacian marks — potential citation mismatch.",
+      "suggest": "Clarify attribution: 'McPherron et al. (2022) interpret repeated sequences as possible notational devices' or verify the citation is correct."
+    },
+    {
+      "page": 2,
+      "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do",
+      "status": "warning",
+      "reason": "Conditional 'If they were' suggests uncertainty, but the study proceeds to test this. The logic would be stronger as: 'If these marks represent shared conventions, their repertoires should differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006).'",
+      "suggest": "Change 'might differ' to 'should differ' to reflect a testable prediction."
+    },
+    {
+      "page": 2,
+      "quote": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+      "status": "warning",
+      "reason": "First-person 'I ask' is unusual for a scientific paper; consider passive or third-person construction for consistency with formal academic style.",
+      "suggest": "Change to 'This study asks whether sign repertoires differ between Germany and France using SignBase (Dutkiewicz et al., 2020).'"
+    },
+    {
+      "page": 2,
+      "quote": "Germany (n = 264) and France (n = 148) provide most records, so I restricted the analysis to these two countries and removed duplicate records",
+      "status": "error",
+      "reason": "The Results section states 'The analysed sample contains 108 objects (46 German, 62 French)' — a major discrepancy from the 264 and 148 mentioned here. The text says 'removed duplicate records' but doesn't explain the dramatic reduction. This is a factual inconsistency that must be resolved.",
+      "suggest": "Clarify the sample reduction: explain why n=264 German and n=148 French records become n=46 and n=62 after deduplication and filtering. Add the filtering criteria to Methods."
+    },
+    {
+      "page": 3,
+      "quote": "The analysed sample contains 108 objects (46 German, 62 French)",
+      "status": "error",
+      "reason": "Sample size (108) contradicts Methods statement of 264+148=412 records before deduplication. The 74% reduction is unexplained. Also, 46+62=108 but the text says '46 German, 62 French' — this sums correctly but the provenance is unclear.",
+      "suggest": "Add explicit filtering steps in Methods: distinct(site_name, object_type) removed how many records? Report n at each stage."
+    },
+    {
+      "page": 3,
+      "quote": "The most frequent sign type is notch in Germany and notch in France",
+      "status": "warning",
+      "reason": "Repetitive phrasing 'notch in Germany and notch in France' — better: 'Notch is the most frequent sign type in both Germany and France.'",
+      "suggest": "Rephrase for conciseness: 'Notch is the most frequent sign type in both countries.'"
+    },
+    {
+      "page": 4,
+      "quote": "Bockstein−Törle",
+      "status": "warning",
+      "reason": "Inconsistent hyphen/dash usage: 'Bockstein−Törle' uses a non-standard dash (possibly en-dash or special character), while 'Hohlenstein−Stadel' uses the same. Other site names use spaces. Check for consistent formatting.",
+      "suggest": "Standardize site name formatting — either all with spaces or all with consistent hyphens."
+    },
+    {
+      "page": 4,
+      "quote": "Hohlenstein−Stadel",
+      "status": "warning",
+      "reason": "Same non-standard dash character as Bockstein−Törle. Inconsistent with other site names like 'Hohle Fels', 'Geissenklösterle', 'Vogelherd' which use spaces.",
+      "suggest": "Standardize to spaces or consistent hyphens across all site names."
+    },
+    {
+      "page": 5,
+      "quote": "Vogelherd alone supplies 30% of the German objects, and Castanet supplies 13% of the French ones",
+      "status": "warning",
+      "reason": "Specific percentages (30%, 13%) are given without showing the calculation or raw numbers. With only 46 German objects, 30% = ~14 objects from Vogelherd. This should be verifiable from the data.",
+      "suggest": "Add raw counts: 'Vogelherd alone supplies 14 of 46 German objects (30%), and Castanet supplies 8 of 62 French objects (13%).'"
+    },
+    {
+      "page": 5,
+      "quote": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+      "status": "warning",
+      "reason": "Important methodological caveat introduced in Discussion rather than Methods. This affects the statistical validity of the proportion comparisons in Results.",
+      "suggest": "Move this caveat to Methods or Limitations section; acknowledge in Results that object-level proportions are not independent observations."
+    },
+    {
+      "page": 5,
+      "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+      "status": "warning",
+      "reason": "The 80% claim (37 of 46 objects) is specific but unsupported by displayed data. Figure 1 shows site-level counts but German sites are not individually labeled with totals in the text.",
+      "suggest": "Provide the site-level breakdown in text or a table: 'Vogelherd (14), Hohle Fels (12), Geissenklösterle (11) = 37 of 46 (80%).'"
+    },
+    {
+      "page": 5,
+      "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+      "status": "warning",
+      "reason": "The conclusion hedges appropriately with 'do not yet show,' but the abstract/introduction (if any) should be checked for overclaiming. The paper as a whole is appropriately cautious.",
+      "suggest": "No change needed; this is good cautious language."
+    },
+    {
+      "page": 1,
+      "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+      "status": "warning",
+      "reason": "Reference Conard (2009) cites Science 459(7244), 248–252. The volume 459 for Science in 2009 is correct. However, the paper title in references says 'basal Aurignacian' — ensure consistency with 'Aurignacian' usage in text.",
+      "suggest": "Verify reference details match the cited claim about age."
+    },
+    {
+      "page": 2,
+      "quote": "signbase <- read_csv(\"https://ndownloader.figshare.com/files/24118688\", show_col_types = FALS",
+      "status": "warning",
+      "reason": "Code snippet appears in the paper text (lines 12-14). 'FALS' is truncated (should be 'FALSE'). This appears to be a PDF parsing artifact from embedded R code, not actual paper prose.",
+      "suggest": "Remove code snippets from the prose version or ensure they are correctly formatted in a separate code appendix."
+    }
+  ]
+}

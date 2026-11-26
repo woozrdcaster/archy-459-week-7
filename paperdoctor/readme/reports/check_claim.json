@@ -1,0 +1,772 @@
+{
+  "summary": {
+    "total_claims": 70,
+    "by_evidence_type": {
+      "experiment": 47,
+      "related_work": 11,
+      "theoretical": 8,
+      "code": 43
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "source": "introduction",
+      "page": 1,
+      "quote": "Using SignBase (Dutkiewicz et al., 2020), I ask whether sign repertoires differ between Germany and France",
+      "claim": "The author uses SignBase to test whether sign repertoires differ between Germany and France",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ]
+    },
+    {
+      "id": 2,
+      "source": "methods",
+      "page": 2,
+      "quote": "SignBase v1.0 (Bentz et al., 2020) records 531 Aurignacian mobile objects from 65 sites in 13 countries",
+      "claim": "SignBase v1.0 contains 531 Aurignacian mobile objects from 65 sites across 13 countries",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 3,
+      "source": "methods",
+      "page": 2,
+      "quote": "with 31 binary columns for the presence of each sign type",
+      "claim": "SignBase has 31 binary columns recording presence of each sign type",
+      "evidence_type": [
+        "related_work",
+        "code"
+      ]
+    },
+    {
+      "id": 4,
+      "source": "methods",
+      "page": 2,
+      "quote": "Germany (n = 264) and France (n = 148) provide most records",
+      "claim": "Germany contributes 264 records and France 148 records to SignBase",
+      "evidence_type": [
+        "related_work",
+        "code"
+      ]
+    },
+    {
+      "id": 5,
+      "source": "methods",
+      "page": 2,
+      "quote": "I restricted the analysis to these two countries and removed duplicate records",
+      "claim": "Analysis is restricted to Germany and France with duplicate records removed",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ]
+    },
+    {
+      "id": 6,
+      "source": "methods",
+      "page": 2,
+      "quote": "I calculated the proportion of objects carrying each sign type in each country and counted the objects from each site",
+      "claim": "Proportions of objects carrying each sign type per country and site-level object counts were calculated",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ]
+    },
+    {
+      "id": 7,
+      "source": "results",
+      "page": 3,
+      "quote": "The analysed sample contains 108 objects (46 German, 62 French)",
+      "claim": "Final analyzed sample contains 108 objects: 46 from Germany and 62 from France",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 8,
+      "source": "results",
+      "page": 3,
+      "quote": "The most frequent sign type is notch in Germany and notch in France",
+      "claim": "Notch is the most frequent sign type in both Germany and France",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 9,
+      "source": "results",
+      "page": 3,
+      "quote": "The German objects come from 9 sites and the French objects from 21",
+      "claim": "German objects originate from 9 sites, French objects from 21 sites",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 10,
+      "source": "results",
+      "page": 3,
+      "quote": "Figure 1 shows how the common sign types are spread across these sites",
+      "claim": "Figure 1 displays the distribution of common sign types across sites",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 11,
+      "source": "results",
+      "page": 4,
+      "quote": "Number of objects at each site carrying each of the ten most common sign types",
+      "claim": "Figure 1 shows object counts per site for the ten most common sign types",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 12,
+      "source": "results",
+      "page": 4,
+      "quote": "Sites are ordered by their total number of analysed objects; sites with none of these sign types are not shown",
+      "claim": "Figure 1 orders sites by total analyzed objects and excludes sites with zero of the top 10 sign types",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 13,
+      "source": "discussion",
+      "page": 5,
+      "quote": "These patterns should be read cautiously",
+      "claim": "The reported patterns require cautious interpretation",
+      "evidence_type": [
+        "theoretical"
+      ]
+    },
+    {
+      "id": 14,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Vogelherd alone supplies 30% of the German objects",
+      "claim": "Vogelherd contributes 30% of German objects in the sample",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 15,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Castanet supplies 13% of the French ones",
+      "claim": "Castanet contributes 13% of French objects in the sample",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 16,
+      "source": "discussion",
+      "page": 5,
+      "quote": "a national difference may reflect the excavation and preservation history of a few sites",
+      "claim": "Observed national differences could reflect excavation/preservation bias from a few sites",
+      "evidence_type": [
+        "theoretical"
+      ]
+    },
+    {
+      "id": 17,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Objects from the same layer are not independent, so sites rather than objects are the better unit of comparison",
+      "claim": "Objects from same layer lack independence, making sites the appropriate unit of comparison",
+      "evidence_type": [
+        "theoretical"
+      ]
+    },
+    {
+      "id": 18,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "In this sample, Germany and France share their common sign types and differ only in rare ones",
+      "claim": "Germany and France share common sign types and differ only in rare sign types",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 19,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "Notches and lines are the two most frequent signs in both countries",
+      "claim": "Notches and lines are the top two most frequent sign types in both Germany and France",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 20,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "Notches appear on 57% of German objects and 45% of French objects",
+      "claim": "Notch prevalence: 57% of German objects, 45% of French objects",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 21,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "lines on 35% and 35%",
+      "claim": "Line prevalence: 35% of German objects, 35% of French objects",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 22,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+      "claim": "Oblique lines occur on 15% of German objects vs 2% of French objects",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 23,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "vulva signs appear only in France, on 8% of French objects",
+      "claim": "Vulva signs appear exclusively in France at 8% prevalence",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 24,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+      "claim": "Vogelherd, Hohle Fels, and Geissenklösterle together provide 80% of German objects",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 25,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+      "claim": "Rare sign differences are insufficient evidence for separate regional traditions",
+      "evidence_type": [
+        "theoretical"
+      ]
+    },
+    {
+      "id": 26,
+      "source": "methods",
+      "page": 2,
+      "quote": "removed duplicate records",
+      "claim": "Duplicate records were identified and removed using site_name and object_type as keys",
+      "evidence_type": [
+        "code"
+      ],
+      "implicit_reason": "Code shows distinct(site_name, object_type, .keep_all = TRUE) but paper doesn't specify deduplication criteria"
+    },
+    {
+      "id": 27,
+      "source": "methods",
+      "page": 2,
+      "quote": "calculated the proportion of objects carrying each sign type in each country",
+      "claim": "Sign proportions are calculated per country across all objects",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "Code uses mean(present, na.rm = TRUE) grouped by country and sign"
+    },
+    {
+      "id": 28,
+      "source": "methods",
+      "page": 2,
+      "quote": "counted the objects from each site",
+      "claim": "Site-level object counts were computed for each country",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "Code shows count(country, site_name) with share calculation"
+    },
+    {
+      "id": 29,
+      "source": "methods",
+      "page": 2,
+      "quote": "summarise(n = sum(n_present), .by = sign) |> slice_max(n, n = 10, with_ties = FALSE) |> pull(sign)",
+      "claim": "Top 10 sign types selected by total presence count across both countries, no ties",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "Code explicitly shows top 10 selection logic with with_ties = FALSE"
+    },
+    {
+      "id": 30,
+      "source": "results",
+      "page": 3,
+      "quote": "Figure 1 shows how the common sign types are spread across these sites",
+      "claim": "Figure 1 visualizes site-level sign frequency for top 10 signs",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "Code shows ggplot with facet_grid by country, size mapping to object count"
+    },
+    {
+      "id": 31,
+      "source": "results",
+      "page": 4,
+      "quote": "Sites are ordered by their total number of analysed objects",
+      "claim": "Site ordering in Figure 1 uses fct_reorder(site_name, n_site)",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "Code explicitly uses fct_reorder with n_site for y-axis ordering"
+    },
+    {
+      "id": 32,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Vogelherd alone supplies 30% of the German objects",
+      "claim": "Vogelherd's 30% share is calculated from 46 German objects total",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "30% of 46 = ~14 objects; implies Vogelherd has ~14 German objects"
+    },
+    {
+      "id": 33,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Castanet supplies 13% of the French ones",
+      "claim": "Castanet's 13% share is calculated from 62 French objects total",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "13% of 62 = ~8 objects; implies Castanet has ~8 French objects"
+    },
+    {
+      "id": 34,
+      "source": "discussion",
+      "page": 5,
+      "quote": "Objects from the same layer are not independent",
+      "claim": "Within-layer object clustering violates independence assumption for object-level analysis",
+      "evidence_type": [
+        "theoretical"
+      ],
+      "implicit_reason": "Standard archaeological statistics principle; not empirically tested in paper"
+    },
+    {
+      "id": 35,
+      "source": "discussion",
+      "page": 5,
+      "quote": "sites rather than objects are the better unit of comparison",
+      "claim": "Site-level aggregation is methodologically superior to object-level for this data",
+      "evidence_type": [
+        "theoretical"
+      ],
+      "implicit_reason": "Asserted without formal statistical justification or sensitivity analysis"
+    },
+    {
+      "id": 36,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "In this sample, Germany and France share their common sign types",
+      "claim": "Top 10 sign types are identical between Germany and France",
+      "evidence_type": [
+        "experiment"
+      ],
+      "implicit_reason": "Implies set equality of top10 signs; should be verifiable from sign_freq table"
+    },
+    {
+      "id": 37,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "differ only in rare ones",
+      "claim": "All sign type differences between countries are in low-frequency signs (<10 objects)",
+      "evidence_type": [
+        "experiment"
+      ],
+      "implicit_reason": "Threshold of 'fewer than ten objects' used to define 'rare'"
+    },
+    {
+      "id": 38,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "Notches appear on 57% of German objects and 45% of French objects",
+      "claim": "Notch prevalence difference between countries is 12 percentage points",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "Numeric implication: 57% - 45% = 12pp difference"
+    },
+    {
+      "id": 39,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "lines on 35% and 35%",
+      "claim": "Line prevalence is identical (35%) in both countries",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "Exact equality claim; should match sign_freq proportions"
+    },
+    {
+      "id": 40,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+      "claim": "Oblique line prevalence difference is 13 percentage points",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "Numeric implication: 15% - 2% = 13pp difference"
+    },
+    {
+      "id": 41,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "vulva signs appear only in France, on 8% of French objects",
+      "claim": "Vulva signs have 0% prevalence in Germany, 8% in France",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "Strong claim of complete absence in Germany; requires zero-count verification"
+    },
+    {
+      "id": 42,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+      "claim": "Top 3 German sites contribute 80% of 46 German objects (~37 objects)",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ],
+      "implicit_reason": "80% of 46 = 36.8; implies these 3 sites have ~37 objects combined"
+    },
+    {
+      "id": 43,
+      "source": "conclusion",
+      "page": 5,
+      "quote": "these few rare-sign contrasts do not yet show separate regional traditions",
+      "claim": "Rare sign differences are statistically/subsantively insufficient to infer distinct traditions",
+      "evidence_type": [
+        "theoretical"
+      ],
+      "implicit_reason": "Interpretive conclusion; 'do not yet show' implies evidentiary threshold not met"
+    },
+    {
+      "id": 44,
+      "source": "abstract vs conclusion",
+      "page": 1,
+      "quote": "I ask whether sign repertoires differ between Germany and France",
+      "claim": "Research question in introduction matches conclusion about shared common types and rare differences",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 45,
+      "source": "methods vs code",
+      "page": 2,
+      "quote": "removed duplicate records",
+      "claim": "Deduplication method in text matches code: distinct(site_name, object_type, .keep_all = TRUE)",
+      "evidence_type": [
+        "code"
+      ]
+    },
+    {
+      "id": 46,
+      "source": "methods vs code",
+      "page": 2,
+      "quote": "calculated the proportion of objects carrying each sign type in each country",
+      "claim": "Proportion calculation in text matches code: mean(present, na.rm = TRUE) by country, sign",
+      "evidence_type": [
+        "code"
+      ]
+    },
+    {
+      "id": 47,
+      "source": "methods vs code",
+      "page": 2,
+      "quote": "counted the objects from each site",
+      "claim": "Site counting in text matches code: count(country, site_name) with share calculation",
+      "evidence_type": [
+        "code"
+      ]
+    },
+    {
+      "id": 48,
+      "source": "results vs figure",
+      "page": 3,
+      "quote": "Figure 1 shows how the common sign types are spread across these sites",
+      "claim": "Figure 1 caption matches code: 'Number of objects at each site carrying each of the ten most common sign types'",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 49,
+      "source": "results vs figure",
+      "page": 4,
+      "quote": "Sites are ordered by their total number of analysed objects",
+      "claim": "Figure 1 site ordering description matches code: fct_reorder(site_name, n_site)",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ]
+    },
+    {
+      "id": 50,
+      "source": "conclusion vs results",
+      "page": 5,
+      "quote": "Notches appear on 57% of German objects and 45% of French objects",
+      "claim": "Notch percentages in conclusion should match sign_freq proportions for notch by country",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 51,
+      "source": "conclusion vs results",
+      "page": 5,
+      "quote": "lines on 35% and 35%",
+      "claim": "Line percentages in conclusion should match sign_freq proportions for line by country",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 52,
+      "source": "conclusion vs results",
+      "page": 5,
+      "quote": "oblique lines occur on 15% of German objects but 2% of French ones",
+      "claim": "Oblique line percentages should match sign_freq proportions for obline by country",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 53,
+      "source": "conclusion vs results",
+      "page": 5,
+      "quote": "vulva signs appear only in France, on 8% of French objects",
+      "claim": "Vulva sign percentages should match sign_freq: 0% Germany, 8% France",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 54,
+      "source": "discussion vs results",
+      "page": 5,
+      "quote": "Vogelherd alone supplies 30% of the German objects",
+      "claim": "Vogelherd's 30% claim should match site_counts for Germany",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 55,
+      "source": "discussion vs results",
+      "page": 5,
+      "quote": "Castanet supplies 13% of the French ones",
+      "claim": "Castanet's 13% claim should match site_counts for France",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 56,
+      "source": "conclusion vs discussion",
+      "page": 5,
+      "quote": "Three sites (Vogelherd, Hohle Fels, and Geissenklösterle) supply 80% of the German objects",
+      "claim": "Top 3 German sites' combined share should equal ~80% per site_counts",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 57,
+      "source": "introduction",
+      "page": 1,
+      "quote": "The Aurignacian, about 43,000–33,000 years ago, is the first Upper Palaeolithic technocomplex to spread across most of Europe",
+      "claim": "Aurignacian dated to 43,000-33,000 BP and is the first pan-European Upper Palaeolithic technocomplex",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 58,
+      "source": "introduction",
+      "page": 1,
+      "quote": "Its best-known objects come from Hohle Fels and Geissenklösterle, two caves in the Lone Valley of the Swabian Jura",
+      "claim": "Hohle Fels and Geissenklösterle are the most famous Aurignacian sites in the Swabian Jura",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 59,
+      "source": "introduction",
+      "page": 1,
+      "quote": "where ivory figurines and flutes were found in well-dated layers (Higham et al., 2012)",
+      "claim": "Ivory figurines and flutes from Hohle Fels/Geissenklösterle come from well-dated layers per Higham et al. 2012",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 60,
+      "source": "introduction",
+      "page": 1,
+      "quote": "The Hohle Fels female figurine, carved from mammoth ivory, is at least 35,000 years old (Conard, 2009)",
+      "claim": "Hohle Fels female figurine is ≥35,000 years old per Conard 2009",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 61,
+      "source": "introduction",
+      "page": 2,
+      "quote": "Repeated sequences of such marks have been read as possible notational or information-storage devices (McPherron et al., 2022)",
+      "claim": "McPherron et al. 2022 interpret repeated mark sequences as possible notational systems",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 62,
+      "source": "introduction",
+      "page": 2,
+      "quote": "If they were shared conventions, their repertoires might differ between regions, as personal ornaments do (Vanhaeren & d'Errico, 2006)",
+      "claim": "Vanhaeren & d'Errico 2006 show personal ornament repertoires differ regionally in the Aurignacian",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 63,
+      "source": "methods",
+      "page": 2,
+      "quote": "SignBase v1.0 (Bentz et al., 2020)",
+      "claim": "SignBase version 1.0 is cited as Bentz et al. 2020",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 64,
+      "source": "methods",
+      "page": 2,
+      "quote": "SignBase (Dutkiewicz et al., 2020)",
+      "claim": "SignBase is also cited as Dutkiewicz et al. 2020 in Scientific Data",
+      "evidence_type": [
+        "related_work"
+      ]
+    },
+    {
+      "id": 65,
+      "source": "methods vs results",
+      "page": 2,
+      "quote": "Germany (n = 264) and France (n = 148) provide most records",
+      "claim": "SignBase has 412 German+French records but analysis uses only 108 after deduplication",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "74% reduction (412→108) implies aggressive deduplication; not explicitly discussed"
+    },
+    {
+      "id": 66,
+      "source": "methods vs results",
+      "page": 2,
+      "quote": "removed duplicate records",
+      "claim": "Deduplication on (site_name, object_type) reduces German records from 264 to 46 and French from 148 to 62",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ],
+      "implicit_reason": "Code shows distinct(site_name, object_type); results show 46 German, 62 French"
+    },
+    {
+      "id": 67,
+      "source": "results",
+      "page": 3,
+      "quote": "The German objects come from 9 sites and the French objects from 21",
+      "claim": "After deduplication, 9 German sites and 21 French sites remain in analysis",
+      "evidence_type": [
+        "experiment",
+        "code"
+      ]
+    },
+    {
+      "id": 68,
+      "source": "results",
+      "page": 3,
+      "quote": "The most frequent sign type is notch in Germany and notch in France",
+      "claim": "Notch is the single most frequent sign in both countries independently",
+      "evidence_type": [
+        "experiment"
+      ]
+    },
+    {
+      "id": 69,
+      "source": "results",
+      "page": 4,
+      "quote": "sites with none of these sign types are not shown",
+      "claim": "Figure 1 excludes sites that have zero objects with any of the top 10 sign types",
+      "evidence_type": [
+        "code",
+        "experiment"
+      ]
+    },
+    {
+      "id": 70,
+      "source": "discussion",
+      "page": 5,
+      "quote": "so a national difference may reflect the excavation and preservation history of a few sites",
+      "claim": "Site-level sampling bias could fully explain any observed national differences",
+      "evidence_type": [
+        "theoretical"
+      ]
+    }
+  ]
+}
